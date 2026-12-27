@@ -1,0 +1,23 @@
+{
+  "skill": "miracle-core-positioning",
+  "should_trigger": [
+    "Write our value proposition",
+    "What should our main message be?",
+    "Help me position my business against competitors",
+    "Which claims on my site can I prove?",
+    "Give me 3 message pillars for my homepage",
+    "Wie sollen wir uns gegenüber der Konkurrenz positionieren?"
+  ],
+  "should_not_trigger": [
+    "Who is my ideal customer?",
+    "Why do customers switch to us?",
+    "Make a profile of my competitors",
+    "Write a blog post about our product",
+    "How big is my market?"
+  ],
+  "expected_outputs": [
+    ".marketing/core/positioning.md",
+    ".marketing/core/sources.csv",
+    ".marketing/reports/YYYY-MM-DD-core-positioning.md"
+  ]
+}

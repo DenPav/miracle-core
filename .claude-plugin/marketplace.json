@@ -1,0 +1,14 @@
+{
+  "name": "miracle-core",
+  "owner": {
+    "name": "DenPav"
+  },
+  "description": "Miracle suite: marketing skills for AI agents. Miracle Core gives the customer, competitor and market base for all other Miracle plugins.",
+  "plugins": [
+    {
+      "name": "miracle-core",
+      "source": "./",
+      "description": "Competitor profiles, ICP, Jobs to Be Done, positioning and market data."
+    }
+  ]
+}

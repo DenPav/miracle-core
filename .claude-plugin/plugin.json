@@ -1,0 +1,10 @@
+{
+  "name": "miracle-core",
+  "version": "0.1.0",
+  "description": "Core marketing skills: competitor profiles, ideal customer profile, Jobs to Be Done, positioning and market data, from real reviews and search data. All Miracle plugins read the results.",
+  "author": { "name": "DenPav" },
+  "homepage": "https://github.com/DenPav/miracle-core",
+  "repository": "https://github.com/DenPav/miracle-core",
+  "license": "MIT",
+  "keywords": ["marketing", "icp", "jobs-to-be-done", "positioning", "competitors", "dataforseo"]
+}

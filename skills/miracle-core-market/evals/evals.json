@@ -1,0 +1,23 @@
+{
+  "skill": "miracle-core-market",
+  "should_trigger": [
+    "How big is my market?",
+    "Is demand for my category growing or falling?",
+    "When is the season for my products?",
+    "Which regions have the most demand for my service?",
+    "How many potential B2B buyers can I reach?",
+    "Wie groß ist die Nachfrage nach meinen Angeboten?"
+  ],
+  "should_not_trigger": [
+    "Who is my ideal customer?",
+    "Make a profile of my competitors",
+    "Find keywords for my new page",
+    "Write our value proposition",
+    "Audit my site"
+  ],
+  "expected_outputs": [
+    ".marketing/core/market.csv",
+    ".marketing/core/market.md",
+    ".marketing/reports/YYYY-MM-DD-core-market.md"
+  ]
+}

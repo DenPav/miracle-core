@@ -1,0 +1,24 @@
+{
+  "skill": "miracle-core-icp",
+  "should_trigger": [
+    "Who is my ideal customer?",
+    "Find my buyer segments from my CRM export",
+    "What do my customers say and which words do they use?",
+    "Build an ICP for my business",
+    "Which customers bring me the most money?",
+    "Wer sind meine idealen Kunden?"
+  ],
+  "should_not_trigger": [
+    "Make a profile of my competitors",
+    "Why do customers switch to us? Jobs to be done",
+    "Write our value proposition",
+    "How big is my market?",
+    "Find keywords for my shop"
+  ],
+  "expected_outputs": [
+    ".marketing/core/icp.md",
+    ".marketing/core/voice.csv",
+    ".marketing/core/sources.csv",
+    ".marketing/reports/YYYY-MM-DD-core-icp.md"
+  ]
+}

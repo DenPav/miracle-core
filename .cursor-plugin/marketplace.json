@@ -1,0 +1,5 @@
+{
+  "name": "miracle-core",
+  "owner": { "name": "DenPav" },
+  "plugins": [ { "name": "miracle-core", "source": "./" } ]
+}
