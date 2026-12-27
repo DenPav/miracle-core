@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-27)
+
+- Workspace contract 1.20.0. The `core/` files do not change.
+- New click rates in "Estimated search value". It has 3 values now: the value now, the value at the target position, and what the work can add. `miracle-core-market` uses this section only when you ask for a money value.
+- The B2B and SaaS profile uses the correct path of the customer profile, `core/icp.md`.
+
 ## 0.1.0 (2026-12-27)
 
 ### Skills
