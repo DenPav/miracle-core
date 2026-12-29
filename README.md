@@ -83,7 +83,7 @@ Miracle Core is the base of the Miracle suite. Each part covers one direction of
 |---|---|---|
 | **Miracle Core** | Competitor profiles, ideal customer profile, jobs, positioning and market data | Available |
 | Miracle SEO | Research, audit, content and fixes for organic search | Available |
-| Miracle GEO | Visibility in AI answers: ChatGPT, Gemini, Perplexity, AI Overviews | Planned |
+| [Miracle GEO](https://github.com/DenPav/miracle-geo) | Visibility in AI answers: ChatGPT, Gemini, Perplexity, AI Overviews | Available |
 | Miracle Paid Search | Google Ads and Microsoft Ads | Planned |
 | Miracle Paid Social | Meta and LinkedIn ads, video ad creation | Planned |
 | Miracle Social | Social media, LinkedIn posts, creator and influencer work | Planned |
