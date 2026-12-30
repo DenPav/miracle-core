@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-30)
+
+- Workspace contract 1.21.0, the same as in Miracle SEO 0.3.1 and Miracle GEO 0.1.0. The `core/` files do not change.
+- `gaps.csv` and `content-plan.csv` have the market of each row. These are files of Miracle SEO. The 5 core skills do not write them.
+- "Estimated search value" has clear rules for 2 or more markets and for files from older versions. `miracle-core-market` uses this section only when you ask for a money value.
+
 ## 0.1.1 (2026-12-27)
 
 - Workspace contract 1.20.0. The `core/` files do not change.

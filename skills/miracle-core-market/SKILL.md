@@ -2,7 +2,7 @@
 name: miracle-core-market
 description: Use when the user wants to know their market - how many people search for the offers of each segment, which countries and regions have the most demand, whether the category grows or falls, which months are the season, how large the reachable audience is, and how many local competitors an area has. Writes the market data that all Miracle plugins read. For buyer segments, use miracle-core-icp. For competitor profiles, use miracle-core-competitors.
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   suite: miracle
 ---
 

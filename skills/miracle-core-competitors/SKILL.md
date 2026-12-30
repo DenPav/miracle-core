@@ -2,7 +2,7 @@
 name: miracle-core-competitors
 description: Use when the user wants to know their competitors as businesses - offers, prices, main claims, who they target, what customers praise and hate in their reviews, and which channels they use - or wants a monthly check of competitor changes. Writes the competitor profiles that all Miracle plugins read. For keywords where competitors beat the site in Google, use seo-competitors. For buyer segments, use miracle-core-icp.
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   suite: miracle
 ---
 
