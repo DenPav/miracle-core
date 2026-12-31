@@ -1,0 +1,24 @@
+{
+  "skill": "miracle-core-style",
+  "should_trigger": [
+    "Create a style guide for my brand",
+    "Make brand guidelines with our colors, fonts and logo",
+    "I need reusable landing page blocks in our design",
+    "Save the look of our website so new pages match it",
+    "We have no design yet, suggest a visual style",
+    "Erstelle einen Styleguide für unsere Marke"
+  ],
+  "should_not_trigger": [
+    "Write our value proposition",
+    "Build a landing page for my Google Ads campaign",
+    "Publish the approved draft as a new page",
+    "What tone of voice does our site have?",
+    "Make an SEO report in my client's colors"
+  ],
+  "expected_outputs": [
+    ".marketing/core/style.md",
+    ".marketing/core/style/tokens.json",
+    ".marketing/core/style/preview.html",
+    ".marketing/core/style/blocks.csv"
+  ]
+}

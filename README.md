@@ -2,13 +2,14 @@
 
 **Know your customers, your competitors and your market, from real data. All Miracle plugins use it.**
 
-Miracle Core is a set of 5 skills for your AI agent. With them, your agent:
+Miracle Core is a set of 6 skills for your AI agent. With them, your agent:
 
 - 🥊 profiles your competitors as businesses
 - 👥 finds your best buyer segments, in the words of your customers
 - 🎯 learns why customers buy, switch and leave
 - 💬 writes what to say to each segment, with proof
 - 📈 measures your market: demand, trend, seasons and regions
+- 🎨 saves your brand style: colors, fonts, logo and page blocks (optional)
 
 You confirm each result before other skills use it. Miracle Core works in Claude Code, Codex, Cursor, Gemini CLI and more than 70 other agent tools.
 
@@ -30,8 +31,9 @@ You confirm each result before other skills use it. Miracle Core works in Claude
 | "Why do customers buy from us?" | `miracle-core-jtbd` | The jobs that customers hire you for, the situation that starts the search, and the forces that make them switch or stay. A short questionnaire adds what only you know. |
 | "What should we say to each segment?" | `miracle-core-positioning` | The market category, the main message, 3 message pillars, claims with proof, the differences from each competitor and answers to objections. 2 or 3 options to choose from. |
 | "How big is my market?" | `miracle-core-market` | Search demand for each segment, the best countries and regions, the trend, the season months and the local competition. |
+| "Create a style guide for my brand" | `miracle-core-style` | Optional. Your colors, fonts and logo files from your site or brand files, 14 landing page blocks in your style, and a preview page. No style yet? The agent offers 2 or 3 directions. |
 
-Each skill works alone. They give the best results in the order of the table, because each skill reads the files of the skills before it.
+Each skill works alone. They give the best results in the order of the table, because each skill reads the files of the skills before it. The brand style is optional, and you can run it at any time.
 
 ## ⚙️ How it works
 
@@ -81,7 +83,7 @@ Miracle Core is the base of the Miracle suite. Each part covers one direction of
 
 | Part | What it adds | Status |
 |---|---|---|
-| **Miracle Core** | Competitor profiles, ideal customer profile, jobs, positioning and market data | Available |
+| **Miracle Core** | Competitor profiles, ideal customer profile, jobs, positioning, market data and brand style | Available |
 | Miracle SEO | Research, audit, content and fixes for organic search | Available |
 | [Miracle GEO](https://github.com/DenPav/miracle-geo) | Visibility in AI answers: ChatGPT, Gemini, Perplexity, AI Overviews | Available |
 | Miracle Paid Search | Google Ads and Microsoft Ads | Planned |
@@ -95,6 +97,7 @@ How Miracle SEO uses Miracle Core (Miracle SEO with workspace contract 1.19.0 or
 - Your confirmed competitor profiles add the competitors that your buyers compare you with.
 - The words and situations of your customers become extra keyword ideas. Searches of groups that are not buyers are removed, after you confirm them.
 - Drafts use the jobs, the questions and the proven claims of your customers. Search intent stays first.
+- New pages use your brand style, if you made it. Miracle SEO offers it one time before the first new page. You can say no. Then it does not ask again.
 
 ---
 
@@ -104,7 +107,7 @@ How Miracle SEO uses Miracle Core (Miracle SEO with workspace contract 1.19.0 or
 
 1. An AI agent tool, for example Claude Code, Codex, Cursor, Gemini CLI or Antigravity CLI.
 2. A DataForSEO account. [Make a DataForSEO account](https://try.dataforseo.com/4jn3oybe1hpb).
-3. Node.js, for the local script that reads customer files. You need it only for `miracle-core-icp` with your own files.
+3. Node.js, for 2 local scripts. One reads customer files (`miracle-core-icp` with your own files). The other makes the page blocks (`miracle-core-style`).
 4. Optional: a CRM export, a customer list or survey answers (CSV or Excel). The skills work without them, but your own data gives better segments.
 
 You do not need to write code, edit configuration files with passwords or keep API keys in files.

@@ -2,7 +2,7 @@
 name: miracle-core-positioning
 description: Use when the user wants to know what to say to each customer segment - the market category, the main message, 3 message pillars, the value proposition, claims with proof, differences from each competitor, and answers to objections. Checks the claims on the site for proof and offers 2 or 3 positioning options. Writes the positioning that all Miracle plugins use for pages, ads and outreach. Run miracle-core-icp and miracle-core-jtbd first.
 metadata:
-  version: 0.1.2
+  version: 0.2.0
   suite: miracle
 ---
 
@@ -107,4 +107,5 @@ The formats are in "core/ files" of the [workspace contract](references/_shared/
 - `miracle-core-icp` and `miracle-core-jtbd`: segments and jobs; run them first.
 - `miracle-core-competitors`: competitor claims and complaints.
 - `miracle-core-market`: market size and trends; it can run after this skill.
+- `miracle-core-style`: optional; how the brand looks (colors, fonts, logo, page blocks).
 - `seo-write`, `seo-pages` (Miracle SEO) and the paid and outbound plugins: they use the main message, the claims with proof and the answers to objections.

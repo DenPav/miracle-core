@@ -2,7 +2,7 @@
 name: miracle-core-icp
 description: Use when the user wants to know who their best customers are - buyer segments, their jobs, pains, triggers, objections and exact words, and the groups that are not buyers - from the user's customer data, reviews, forums and search questions. Writes the ICP that all Miracle plugins read. For competitor profiles, use miracle-core-competitors first. For jobs and switching forces in depth, use miracle-core-jtbd.
 metadata:
-  version: 0.1.2
+  version: 0.2.0
   suite: miracle
 ---
 

@@ -2,7 +2,7 @@
 name: miracle-core-jtbd
 description: Use when the user wants to know why customers buy, switch or leave - the jobs they hire the product for, the situation that starts the search, what pushes and pulls them, what makes them afraid or keeps them with the old way, and the results they want. Combines the agent's draft from reviews and data with a short questionnaire for the user. Writes the jobs that all Miracle plugins use for messages. Run miracle-core-icp first. For claims and the value proposition, use miracle-core-positioning.
 metadata:
-  version: 0.1.2
+  version: 0.2.0
   suite: miracle
 ---
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (2026-12-31)
+
+- Add `miracle-core-style`, an optional brand style guide. It reads the real colors, fonts, logo and buttons from the site or from brand files. Without a clear style, it offers 2 or 3 directions.
+- The skill makes 14 landing page blocks in the brand style as plain HTML and CSS. A preview page shows all of them, and a start page helps users who build alone. A script checks the contrast of the colors.
+- A list shows which block of your own CMS does the same job.
+- Workspace contract 1.24.0: `core/style.md`, the folder `core/style/` and `core.style_guide` in `preferences.md`.
+- One source for each use: new pages and images use the brand style first. Reports use `reports.style` first.
+- Shared text from Miracle SEO: new Google sources, a factor for AI Overviews in the search value, and rules for Google updates.
+
 ## 0.1.2 (2026-12-30)
 
 - Workspace contract 1.21.0, the same as in Miracle SEO 0.3.1 and Miracle GEO 0.1.0. The `core/` files do not change.
