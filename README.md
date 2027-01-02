@@ -86,12 +86,12 @@ Miracle Core is the base of the Miracle suite. Each part covers one direction of
 | **Miracle Core** | Competitor profiles, ideal customer profile, jobs, positioning, market data and brand style | Available |
 | Miracle SEO | Research, audit, content and fixes for organic search | Available |
 | [Miracle GEO](https://github.com/DenPav/miracle-geo) | Visibility in AI answers: ChatGPT, Gemini, Perplexity, AI Overviews | Available |
-| Miracle Paid Search | Google Ads and Microsoft Ads | Planned |
+| Miracle Paid Search | Google Ads and Microsoft Ads, with Google Shopping | Planned |
 | Miracle Paid Social | Meta and LinkedIn ads, video ad creation | Planned |
 | Miracle Social | Social media, LinkedIn posts, creator and influencer work | Planned |
 | Miracle Outbound | Cold outreach, email marketing, lead magnets | Planned |
 | Miracle RevOps | CRM analysis, funnel and attribution | Planned |
-| Miracle Apps | App store optimization, Amazon and Google Shopping | Planned |
+| Miracle Apps | App store optimization for the App Store and Google Play | Planned |
 
 How Miracle SEO uses Miracle Core (Miracle SEO with workspace contract 1.19.0 or later):
 - Your confirmed competitor profiles add the competitors that your buyers compare you with.
